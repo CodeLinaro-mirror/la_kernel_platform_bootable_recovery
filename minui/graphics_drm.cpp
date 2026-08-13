@@ -107,6 +107,7 @@
  */
 
 static uint32_t get_lm_number(const std::string &topology) {
+  if (topology == "sde_none") return 1;
   if (topology == "sde_singlepipe") return 1;
   if (topology == "sde_singlepipe_dsc") return 1;
   if (topology == "sde_singlepipe_vdc") return 1;
